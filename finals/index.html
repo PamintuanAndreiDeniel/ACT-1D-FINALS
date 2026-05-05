@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PC Building Tutorial</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto;
+  background: #1e1e1e;
+  color: white;
+}
+
+.window {
+  width: 95%;
+  height: 90vh;
+  margin: 20px auto;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.sidebar {
+  width: 260px;
+  background: #2b2b2b;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.sidebar h2 {
+  font-size: 16px;
+  text-align: center;
+  margin: 10px 0;
+}
+
+.nav-btn {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+  background: #3a3a3a;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.nav-btn:hover {
+  background: #555;
+}
+
+.main {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.topbar {
+  padding-bottom: 10px;
+  border-bottom: 1px solid #333;
+}
+
+.page {
+  display: none;
+  animation: fade 0.3s ease-in-out;
+}
+
+.page.active {
+  display: block;
+}
+
+@keyframes fade {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+h1 { color: #4ea1ff; }
+
+button.action {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #4ea1ff;
+  color: white;
+  cursor: pointer;
+}
+
+button.action:hover {
+  background: #1f7de0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="window">
+
+  <div class="sidebar">
+    <h2>PERSONAL PROTFOLIO WEBSITE</h2>
+
+    <button class="nav-btn" onclick="showPage(1)"> Home Page</button>
+    <button class="nav-btn" onclick="showPage(2)">1.Name</button>
+    <button class="nav-btn" onclick="showPage(3)">2.Intro</button>
+    <button class="nav-btn" onclick="showPage(4)"> Gallery Page</button>
+    <button class="nav-btn" onclick="showPage(5)">1.Photo </button>
+    <button class="nav-btn" onclick="showPage(6)">2.Photo </button>
+    <button class="nav-btn" onclick="showPage(7)">3.Photo </button>
+    <button class="nav-btn" onclick="showPage(8)">4.Photo </button>
+    <button class="nav-btn" onclick="showPage(9)">5.Photo </button>
+    <button class="nav-btn" onclick="showPage(10)">6.Photo </button>
+    <button class="nav-btn" onclick="showPage(11)"> About Me</button>
+    <button class="nav-btn" onclick="showPage(12)">1.Brief Biography</button>
+    <button class="nav-btn" onclick="showPage(13)"> Skills</button>
+    <button class="nav-btn" onclick="showPage(14)">1.Technical skills/Relevant Skills</button>
+  </div>
+
+  <div class="main">
+
+    <div class="topbar">
+      <strong>PERSONAL PROTFOLIO WEBSITE</strong>
+    </div>
+
+    <div class="page active" id="page1">
+      <h1>Home Page</h1>
+      <img src="image/homepage.png" alt="">
+    </div>
+
+    <div class="page" id="page2"><h1>Name</h1><img src="image/name .png" alt=""></div>
+    <div class="page" id="page3"><h1>Intro</h1><img src="image/intro.png" alt=""></div>
+    <div class="page" id="page4"><h1>Gallery Page</h1><img src="image/gallerypage.png" alt=""></div>
+    <div class="page" id="page5"><h1>Photo</h1><img src="image/hobby1.png" alt=""></div>
+    <div class="page" id="page6"><h1>Photo</h1><img src="image/hobby2.png" alt=""></div>
+    <div class="page" id="page7"><h1>Photo</h1><img src="image/hobby3.png" alt=""></div>
+    <div class="page" id="page8"><h1>Photo</h1><img src="image/hobby4.png" alt=""></div>
+    <div class="page" id="page9"><h1>Photo</h1><img src="image/hobby5.png" alt=""></div>
+    <div class="page" id="page10"><h1>Photo</h1><img src="image/hobby6.png" alt=""></div>
+    <div class="page" id="page11"><h1>About Me</h1><img src="image/aboutme.png" alt=""></div>
+    <div class="page" id="page12"><h1>Brief Biography</h1><img src="image/briefbigraphy.png" alt=""></div>
+    <div class="page" id="page13"><h1>Skills</h1><img src="image/Skills.png" alt=""></div>
+    <div class="page" id="page14"><h1>Technical skills/Relevant Skilss</h1><img src="image/skils1and2.png" alt=""></div>
+
+  </div>
+</div>
+
+<script>
+function showPage(num) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page' + num).classList.add('active');
+}
+</script>
+
+</body>
+</html>
